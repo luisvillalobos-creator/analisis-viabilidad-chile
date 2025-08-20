@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5dbb7121790b03f7a8639ca846c26016 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5dbb7121790b03f7a8639ca846c26016" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5dbb7121790b03f7a8639ca846c26016 = L.map(
+                "map_5dbb7121790b03f7a8639ca846c26016",
+                {
+                    center: [-14.082340572707064, -81.04632750442357],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_26a8f198ba0e84e3bb0b965a95586a4f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_26a8f198ba0e84e3bb0b965a95586a4f.addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var marker_09b2e5ce4f6846fc681ea65e9f62a77b = L.marker(
+                [-11.281540833330675, -81.246078516428],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_59d2b1fb6f2d3ccb81a66fdc88f20c0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5c340708dce4292d4af14c9db55d8d30 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17baad53af590c27961b613d4f652675 = $(`<div id="html_17baad53af590c27961b613d4f652675" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Oasisville<br>             <b>Índice de Viabilidad:</b> 5.53<br>             <b>Ingreso Promedio:</b> $67306.91<br>             <b>Densidad de Población:</b> 4931<br>             <b>Costo de Alquiler:</b> $574.64             </div>`)[0];
+                popup_5c340708dce4292d4af14c9db55d8d30.setContent(html_17baad53af590c27961b613d4f652675);
+            
+        
+
+        marker_09b2e5ce4f6846fc681ea65e9f62a77b.bindPopup(popup_5c340708dce4292d4af14c9db55d8d30)
+        ;
+
+        
+    
+    
+                marker_09b2e5ce4f6846fc681ea65e9f62a77b.setIcon(icon_59d2b1fb6f2d3ccb81a66fdc88f20c0b);
+            
+    
+            var marker_b4ae95ab2519f47efc3deb8c6544a6f2 = L.marker(
+                [-21.648686706978427, -82.34281726901726],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_26ab3e5703f149e63c6836b7087ea9fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2134607af746c81471cbaf33f439496 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2c808c36bdb706c63f1ec1936471144 = $(`<div id="html_f2c808c36bdb706c63f1ec1936471144" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Selva Negra<br>             <b>Índice de Viabilidad:</b> 5.44<br>             <b>Ingreso Promedio:</b> $70476.47<br>             <b>Densidad de Población:</b> 3505<br>             <b>Costo de Alquiler:</b> $1580.06             </div>`)[0];
+                popup_f2134607af746c81471cbaf33f439496.setContent(html_f2c808c36bdb706c63f1ec1936471144);
+            
+        
+
+        marker_b4ae95ab2519f47efc3deb8c6544a6f2.bindPopup(popup_f2134607af746c81471cbaf33f439496)
+        ;
+
+        
+    
+    
+                marker_b4ae95ab2519f47efc3deb8c6544a6f2.setIcon(icon_26ab3e5703f149e63c6836b7087ea9fd);
+            
+    
+            var marker_6480297cc52e09d266abacec3e5c8160 = L.marker(
+                [-7.916565890257793, -88.85535187887771],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_d3668fbaaf22ad96a3691be000e09654 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abae4bfc41c262973af9bc62a59f4b18 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_168cea4b27bab61ae809ffe8c06c32e7 = $(`<div id="html_168cea4b27bab61ae809ffe8c06c32e7" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Piedras Negras<br>             <b>Índice de Viabilidad:</b> 5.40<br>             <b>Ingreso Promedio:</b> $83379.51<br>             <b>Densidad de Población:</b> 2766<br>             <b>Costo de Alquiler:</b> $1088.99             </div>`)[0];
+                popup_abae4bfc41c262973af9bc62a59f4b18.setContent(html_168cea4b27bab61ae809ffe8c06c32e7);
+            
+        
+
+        marker_6480297cc52e09d266abacec3e5c8160.bindPopup(popup_abae4bfc41c262973af9bc62a59f4b18)
+        ;
+
+        
+    
+    
+                marker_6480297cc52e09d266abacec3e5c8160.setIcon(icon_d3668fbaaf22ad96a3691be000e09654);
+            
+    
+            var marker_bad1dc32a486132f421e591b6504ca80 = L.marker(
+                [-17.4305171084858, -81.06891914428051],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_d5b8d836e3eddf84851792c134030779 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b9beb166028543b7ab61d3c9df775d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ae6b557c6258b174427e803de6e1200d = $(`<div id="html_ae6b557c6258b174427e803de6e1200d" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Estrella<br>             <b>Índice de Viabilidad:</b> 5.35<br>             <b>Ingreso Promedio:</b> $59992.48<br>             <b>Densidad de Población:</b> 2215<br>             <b>Costo de Alquiler:</b> $918.71             </div>`)[0];
+                popup_8b9beb166028543b7ab61d3c9df775d6.setContent(html_ae6b557c6258b174427e803de6e1200d);
+            
+        
+
+        marker_bad1dc32a486132f421e591b6504ca80.bindPopup(popup_8b9beb166028543b7ab61d3c9df775d6)
+        ;
+
+        
+    
+    
+                marker_bad1dc32a486132f421e591b6504ca80.setIcon(icon_d5b8d836e3eddf84851792c134030779);
+            
+    
+            var marker_d8441c0667daced0c64dbfd3b7f12213 = L.marker(
+                [-27.186033724879927, -79.50762725852377],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_76b0ae2ac6ca8d13f2b134c193d91c66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4617198b6bf5045c695df4c0aad99bb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_226c50b83d57ccc0bfd6c26834c7a341 = $(`<div id="html_226c50b83d57ccc0bfd6c26834c7a341" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Centralia<br>             <b>Índice de Viabilidad:</b> 5.31<br>             <b>Ingreso Promedio:</b> $75604.16<br>             <b>Densidad de Población:</b> 2469<br>             <b>Costo de Alquiler:</b> $1167.01             </div>`)[0];
+                popup_d4617198b6bf5045c695df4c0aad99bb.setContent(html_226c50b83d57ccc0bfd6c26834c7a341);
+            
+        
+
+        marker_d8441c0667daced0c64dbfd3b7f12213.bindPopup(popup_d4617198b6bf5045c695df4c0aad99bb)
+        ;
+
+        
+    
+    
+                marker_d8441c0667daced0c64dbfd3b7f12213.setIcon(icon_76b0ae2ac6ca8d13f2b134c193d91c66);
+            
+    
+            var marker_5970b7085b3a7b4cc24090c72fa26d05 = L.marker(
+                [-13.465500059366176, -86.0072720845456],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a21947fb6d0c78f79aed47084feecd94 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64eeb4fd077405a4bf6903fb74891d08 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e683544e2888af3356c046dc6f50ce66 = $(`<div id="html_e683544e2888af3356c046dc6f50ce66" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> San Juan<br>             <b>Índice de Viabilidad:</b> 5.31<br>             <b>Ingreso Promedio:</b> $67441.22<br>             <b>Densidad de Población:</b> 2853<br>             <b>Costo de Alquiler:</b> $1014.28             </div>`)[0];
+                popup_64eeb4fd077405a4bf6903fb74891d08.setContent(html_e683544e2888af3356c046dc6f50ce66);
+            
+        
+
+        marker_5970b7085b3a7b4cc24090c72fa26d05.bindPopup(popup_64eeb4fd077405a4bf6903fb74891d08)
+        ;
+
+        
+    
+    
+                marker_5970b7085b3a7b4cc24090c72fa26d05.setIcon(icon_a21947fb6d0c78f79aed47084feecd94);
+            
+    
+            var marker_90ba72a5bcc2e62edeb03c9541c14a64 = L.marker(
+                [-17.581999565242825, -78.97790438465624],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_051d2ecfcc92280a170fc802d5f4ec58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e336d4ac8266813b3fec49f289e25bd7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0ae6b640abcbc360ef7b69bc7e5a15d1 = $(`<div id="html_0ae6b640abcbc360ef7b69bc7e5a15d1" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Brisas del Mar<br>             <b>Índice de Viabilidad:</b> 5.27<br>             <b>Ingreso Promedio:</b> $74832.57<br>             <b>Densidad de Población:</b> 1934<br>             <b>Costo de Alquiler:</b> $1013.63             </div>`)[0];
+                popup_e336d4ac8266813b3fec49f289e25bd7.setContent(html_0ae6b640abcbc360ef7b69bc7e5a15d1);
+            
+        
+
+        marker_90ba72a5bcc2e62edeb03c9541c14a64.bindPopup(popup_e336d4ac8266813b3fec49f289e25bd7)
+        ;
+
+        
+    
+    
+                marker_90ba72a5bcc2e62edeb03c9541c14a64.setIcon(icon_051d2ecfcc92280a170fc802d5f4ec58);
+            
+    
+            var marker_2db8307052d183cb53576c76f15554aa = L.marker(
+                [-11.488826767436166, -80.79196244105846],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f36ee8a757c2eaf9f87015819c26bb3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ca499b5f838e1db2d8e53bf3518b4cd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a0be22f0668c5b8c2865bf2b5a6db866 = $(`<div id="html_a0be22f0668c5b8c2865bf2b5a6db866" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Loma Encantada<br>             <b>Índice de Viabilidad:</b> 5.26<br>             <b>Ingreso Promedio:</b> $69396.93<br>             <b>Densidad de Población:</b> 4373<br>             <b>Costo de Alquiler:</b> $1645.25             </div>`)[0];
+                popup_1ca499b5f838e1db2d8e53bf3518b4cd.setContent(html_a0be22f0668c5b8c2865bf2b5a6db866);
+            
+        
+
+        marker_2db8307052d183cb53576c76f15554aa.bindPopup(popup_1ca499b5f838e1db2d8e53bf3518b4cd)
+        ;
+
+        
+    
+    
+                marker_2db8307052d183cb53576c76f15554aa.setIcon(icon_f36ee8a757c2eaf9f87015819c26bb3e);
+            
+    
+            var marker_0880ecf18419e37b1f808597304969ef = L.marker(
+                [-25.4573697550958, -76.38264435143975],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_1b252b3739a9028d1c56d3ae0388dc7b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_961c377890c616cfb94ee74f4c29a515 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dbf51297e6ec6dd4719bfdb68098016c = $(`<div id="html_dbf51297e6ec6dd4719bfdb68098016c" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Paso Ancho<br>             <b>Índice de Viabilidad:</b> 5.26<br>             <b>Ingreso Promedio:</b> $47805.28<br>             <b>Densidad de Población:</b> 4036<br>             <b>Costo de Alquiler:</b> $1592.02             </div>`)[0];
+                popup_961c377890c616cfb94ee74f4c29a515.setContent(html_dbf51297e6ec6dd4719bfdb68098016c);
+            
+        
+
+        marker_0880ecf18419e37b1f808597304969ef.bindPopup(popup_961c377890c616cfb94ee74f4c29a515)
+        ;
+
+        
+    
+    
+                marker_0880ecf18419e37b1f808597304969ef.setIcon(icon_1b252b3739a9028d1c56d3ae0388dc7b);
+            
+    
+            var marker_f9a9f14e67d1f68280668d7165e7c847 = L.marker(
+                [-23.71679131013832, -88.05470764351233],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_4073cf84136c9c2a1d130e3609eb7d60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a79ab1f6fa004b6b03d408ee48df8724 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_51cccc24a57c87258637d1e8d894d53c = $(`<div id="html_51cccc24a57c87258637d1e8d894d53c" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Río Lento<br>             <b>Índice de Viabilidad:</b> 5.24<br>             <b>Ingreso Promedio:</b> $45979.01<br>             <b>Densidad de Población:</b> 3869<br>             <b>Costo de Alquiler:</b> $559.09             </div>`)[0];
+                popup_a79ab1f6fa004b6b03d408ee48df8724.setContent(html_51cccc24a57c87258637d1e8d894d53c);
+            
+        
+
+        marker_f9a9f14e67d1f68280668d7165e7c847.bindPopup(popup_a79ab1f6fa004b6b03d408ee48df8724)
+        ;
+
+        
+    
+    
+                marker_f9a9f14e67d1f68280668d7165e7c847.setIcon(icon_4073cf84136c9c2a1d130e3609eb7d60);
+            
+    
+            var marker_6368d0a19bd3320c2be22d6502df7113 = L.marker(
+                [-22.434519436881907, -83.25077041521942],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_fb28b14f26966bb28911dc8cf854f3de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58a73dbab465226ec8e4aeb8317f1bb3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_85115e33bb4d7d6324c65c91ed4274c1 = $(`<div id="html_85115e33bb4d7d6324c65c91ed4274c1" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Sierra Nevada<br>             <b>Índice de Viabilidad:</b> 5.24<br>             <b>Ingreso Promedio:</b> $77804.29<br>             <b>Densidad de Población:</b> 1705<br>             <b>Costo de Alquiler:</b> $1289.30             </div>`)[0];
+                popup_58a73dbab465226ec8e4aeb8317f1bb3.setContent(html_85115e33bb4d7d6324c65c91ed4274c1);
+            
+        
+
+        marker_6368d0a19bd3320c2be22d6502df7113.bindPopup(popup_58a73dbab465226ec8e4aeb8317f1bb3)
+        ;
+
+        
+    
+    
+                marker_6368d0a19bd3320c2be22d6502df7113.setIcon(icon_fb28b14f26966bb28911dc8cf854f3de);
+            
+    
+            var marker_27c85bd94e74bbcbc1562947778e7fec = L.marker(
+                [-24.519912956476865, -89.73251370337375],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f276069b74935212307ffe3b6a79df5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5815bbb50aa8bfebd73fd6a1885a938e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cf858d42b5be94ead0f93142905193ac = $(`<div id="html_cf858d42b5be94ead0f93142905193ac" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Metrópolis<br>             <b>Índice de Viabilidad:</b> 5.23<br>             <b>Ingreso Promedio:</b> $52331.22<br>             <b>Densidad de Población:</b> 4180<br>             <b>Costo de Alquiler:</b> $866.36             </div>`)[0];
+                popup_5815bbb50aa8bfebd73fd6a1885a938e.setContent(html_cf858d42b5be94ead0f93142905193ac);
+            
+        
+
+        marker_27c85bd94e74bbcbc1562947778e7fec.bindPopup(popup_5815bbb50aa8bfebd73fd6a1885a938e)
+        ;
+
+        
+    
+    
+                marker_27c85bd94e74bbcbc1562947778e7fec.setIcon(icon_f276069b74935212307ffe3b6a79df5d);
+            
+    
+            var marker_e37658590b1eff9fba43587e0ba71155 = L.marker(
+                [-0.7820182849606638, -88.19879471668814],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a57ff4a64ca314801320d4d12f5e7f5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d739577a2ec996079d53ef1f6daf31a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_769bd54bc5ce9da6b285311d5a9eb3e8 = $(`<div id="html_769bd54bc5ce9da6b285311d5a9eb3e8" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Lugar Feliz<br>             <b>Índice de Viabilidad:</b> 5.22<br>             <b>Ingreso Promedio:</b> $55490.50<br>             <b>Densidad de Población:</b> 2133<br>             <b>Costo de Alquiler:</b> $500.00             </div>`)[0];
+                popup_8d739577a2ec996079d53ef1f6daf31a.setContent(html_769bd54bc5ce9da6b285311d5a9eb3e8);
+            
+        
+
+        marker_e37658590b1eff9fba43587e0ba71155.bindPopup(popup_8d739577a2ec996079d53ef1f6daf31a)
+        ;
+
+        
+    
+    
+                marker_e37658590b1eff9fba43587e0ba71155.setIcon(icon_a57ff4a64ca314801320d4d12f5e7f5a);
+            
+    
+            var marker_d4f149705ad25b43eea9358cdb8c7060 = L.marker(
+                [-7.888182237788712, -75.20411536243792],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f3cb9907a38be0c3922e269b5559f96c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54db2675857c89a521951c051d4ca123 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c8224356617507cea634ed4ae9e7679b = $(`<div id="html_c8224356617507cea634ed4ae9e7679b" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Montaña Clara<br>             <b>Índice de Viabilidad:</b> 5.21<br>             <b>Ingreso Promedio:</b> $47885.05<br>             <b>Densidad de Población:</b> 4092<br>             <b>Costo de Alquiler:</b> $684.42             </div>`)[0];
+                popup_54db2675857c89a521951c051d4ca123.setContent(html_c8224356617507cea634ed4ae9e7679b);
+            
+        
+
+        marker_d4f149705ad25b43eea9358cdb8c7060.bindPopup(popup_54db2675857c89a521951c051d4ca123)
+        ;
+
+        
+    
+    
+                marker_d4f149705ad25b43eea9358cdb8c7060.setIcon(icon_f3cb9907a38be0c3922e269b5559f96c);
+            
+    
+            var marker_1df3341628bdb8be3f221152f8c810b5 = L.marker(
+                [-14.783053606937273, -87.3994755428331],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_684020544d19844ab3ec20490ba59962 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_903cb7c473be51cfd6d8f78cf691b955 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb8f2a89601afd437390330c7fcb0101 = $(`<div id="html_eb8f2a89601afd437390330c7fcb0101" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Ojo de Tigre<br>             <b>Índice de Viabilidad:</b> 5.20<br>             <b>Ingreso Promedio:</b> $58035.71<br>             <b>Densidad de Población:</b> 3641<br>             <b>Costo de Alquiler:</b> $1505.84             </div>`)[0];
+                popup_903cb7c473be51cfd6d8f78cf691b955.setContent(html_eb8f2a89601afd437390330c7fcb0101);
+            
+        
+
+        marker_1df3341628bdb8be3f221152f8c810b5.bindPopup(popup_903cb7c473be51cfd6d8f78cf691b955)
+        ;
+
+        
+    
+    
+                marker_1df3341628bdb8be3f221152f8c810b5.setIcon(icon_684020544d19844ab3ec20490ba59962);
+            
+    
+            var marker_30ecaede74939fbc4d7a82f34961431f = L.marker(
+                [-14.1233535506074, -76.27094978650236],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_42f9995082632228613b075536738055 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96329ee2cf2b781408a97df8ae7122ed = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_37e2b86757027cdf27129ea06b32b1a6 = $(`<div id="html_37e2b86757027cdf27129ea06b32b1a6" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Norte Grande<br>             <b>Índice de Viabilidad:</b> 5.17<br>             <b>Ingreso Promedio:</b> $51805.93<br>             <b>Densidad de Población:</b> 2696<br>             <b>Costo de Alquiler:</b> $983.46             </div>`)[0];
+                popup_96329ee2cf2b781408a97df8ae7122ed.setContent(html_37e2b86757027cdf27129ea06b32b1a6);
+            
+        
+
+        marker_30ecaede74939fbc4d7a82f34961431f.bindPopup(popup_96329ee2cf2b781408a97df8ae7122ed)
+        ;
+
+        
+    
+    
+                marker_30ecaede74939fbc4d7a82f34961431f.setIcon(icon_42f9995082632228613b075536738055);
+            
+    
+            var marker_63199cd88bd59a771f5bb250475a0408 = L.marker(
+                [-16.910016013841226, -86.13599604595257],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_b1cc84b7b1a07c7eeb09a566bbae0fcb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3600cecf2af267cca8f2b4e671033455 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e329b1739c143778ab11489ba30afe29 = $(`<div id="html_e329b1739c143778ab11489ba30afe29" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Pico Blanco<br>             <b>Índice de Viabilidad:</b> 5.16<br>             <b>Ingreso Promedio:</b> $68928.99<br>             <b>Densidad de Población:</b> 3544<br>             <b>Costo de Alquiler:</b> $1444.36             </div>`)[0];
+                popup_3600cecf2af267cca8f2b4e671033455.setContent(html_e329b1739c143778ab11489ba30afe29);
+            
+        
+
+        marker_63199cd88bd59a771f5bb250475a0408.bindPopup(popup_3600cecf2af267cca8f2b4e671033455)
+        ;
+
+        
+    
+    
+                marker_63199cd88bd59a771f5bb250475a0408.setIcon(icon_b1cc84b7b1a07c7eeb09a566bbae0fcb);
+            
+    
+            var marker_3b6402c0664eb866e05e2d67cc657db3 = L.marker(
+                [-12.769909852338458, -88.40005866787665],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_28a04135e40ab6fbe33c5594526e76a6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3c24f5c3961d59aaedb907f5b62bad5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8721ae14a11daa7469f0c3fac0cf627e = $(`<div id="html_8721ae14a11daa7469f0c3fac0cf627e" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Aguas Vivas<br>             <b>Índice de Viabilidad:</b> 5.15<br>             <b>Ingreso Promedio:</b> $57900.12<br>             <b>Densidad de Población:</b> 3628<br>             <b>Costo de Alquiler:</b> $1308.21             </div>`)[0];
+                popup_c3c24f5c3961d59aaedb907f5b62bad5.setContent(html_8721ae14a11daa7469f0c3fac0cf627e);
+            
+        
+
+        marker_3b6402c0664eb866e05e2d67cc657db3.bindPopup(popup_c3c24f5c3961d59aaedb907f5b62bad5)
+        ;
+
+        
+    
+    
+                marker_3b6402c0664eb866e05e2d67cc657db3.setIcon(icon_28a04135e40ab6fbe33c5594526e76a6);
+            
+    
+            var marker_c0b09868f320d1ee198019cf5bc46026 = L.marker(
+                [-2.622856810258355, -70.78195684171655],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_b4aadba82ad9de976bd1833d3626290d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c8091680b5b3b9165b67c4a460c1d97 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_635340fd6807ea0188439f8a1a683c09 = $(`<div id="html_635340fd6807ea0188439f8a1a683c09" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Gran Desafío<br>             <b>Índice de Viabilidad:</b> 5.14<br>             <b>Ingreso Promedio:</b> $38817.60<br>             <b>Densidad de Población:</b> 3718<br>             <b>Costo de Alquiler:</b> $2371.67             </div>`)[0];
+                popup_2c8091680b5b3b9165b67c4a460c1d97.setContent(html_635340fd6807ea0188439f8a1a683c09);
+            
+        
+
+        marker_c0b09868f320d1ee198019cf5bc46026.bindPopup(popup_2c8091680b5b3b9165b67c4a460c1d97)
+        ;
+
+        
+    
+    
+                marker_c0b09868f320d1ee198019cf5bc46026.setIcon(icon_b4aadba82ad9de976bd1833d3626290d);
+            
+    
+            var marker_89c7f531553259aef30b64f99cdaa574 = L.marker(
+                [-25.62087022817764, -71.50117361039149],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_62de5a4a2d8aae2b250db8c6ae815bad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d19131b32a36e12499ba86dc666ab29e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_323945b16bfb80e009fb72aac40ca5fd = $(`<div id="html_323945b16bfb80e009fb72aac40ca5fd" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Cabo Verde<br>             <b>Índice de Viabilidad:</b> 5.10<br>             <b>Ingreso Promedio:</b> $56319.70<br>             <b>Densidad de Población:</b> 1701<br>             <b>Costo de Alquiler:</b> $914.43             </div>`)[0];
+                popup_d19131b32a36e12499ba86dc666ab29e.setContent(html_323945b16bfb80e009fb72aac40ca5fd);
+            
+        
+
+        marker_89c7f531553259aef30b64f99cdaa574.bindPopup(popup_d19131b32a36e12499ba86dc666ab29e)
+        ;
+
+        
+    
+    
+                marker_89c7f531553259aef30b64f99cdaa574.setIcon(icon_62de5a4a2d8aae2b250db8c6ae815bad);
+            
+    
+            var marker_361ebddae5929ea1c6fbd3ab8a900eca = L.marker(
+                [-13.7708157861121, -83.91355736610485],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f7693dd393ae5072fb04053095fc732c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8fe46bea603963ef1be1b5180998ae65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_30bd4dbca4f0975ffc5de55087292ebb = $(`<div id="html_30bd4dbca4f0975ffc5de55087292ebb" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Punta Arena<br>             <b>Índice de Viabilidad:</b> 5.10<br>             <b>Ingreso Promedio:</b> $61799.70<br>             <b>Densidad de Población:</b> 1163<br>             <b>Costo de Alquiler:</b> $521.24             </div>`)[0];
+                popup_8fe46bea603963ef1be1b5180998ae65.setContent(html_30bd4dbca4f0975ffc5de55087292ebb);
+            
+        
+
+        marker_361ebddae5929ea1c6fbd3ab8a900eca.bindPopup(popup_8fe46bea603963ef1be1b5180998ae65)
+        ;
+
+        
+    
+    
+                marker_361ebddae5929ea1c6fbd3ab8a900eca.setIcon(icon_f7693dd393ae5072fb04053095fc732c);
+            
+    
+            var marker_29ad0b970efb4c9ea2f5e265ea3ae880 = L.marker(
+                [-0.4170104991505496, -79.26593513500318],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_b4e0187d94aced2a0e4c0637a17a420d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4119c7ca2265680fd3652ee6abf93534 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_59e6e735378e91ecd19d9bef8e07ba61 = $(`<div id="html_59e6e735378e91ecd19d9bef8e07ba61" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Nueva Alianza<br>             <b>Índice de Viabilidad:</b> 5.09<br>             <b>Ingreso Promedio:</b> $47189.10<br>             <b>Densidad de Población:</b> 2630<br>             <b>Costo de Alquiler:</b> $900.09             </div>`)[0];
+                popup_4119c7ca2265680fd3652ee6abf93534.setContent(html_59e6e735378e91ecd19d9bef8e07ba61);
+            
+        
+
+        marker_29ad0b970efb4c9ea2f5e265ea3ae880.bindPopup(popup_4119c7ca2265680fd3652ee6abf93534)
+        ;
+
+        
+    
+    
+                marker_29ad0b970efb4c9ea2f5e265ea3ae880.setIcon(icon_b4e0187d94aced2a0e4c0637a17a420d);
+            
+    
+            var marker_400266c3e58789214715b00b23754857 = L.marker(
+                [-9.93566355710783, -77.13572644905003],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a8a0ab3786f246df0175327e34a92ebc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_91a59a247d6b50740c84ea40f8b8c170 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f7c509eef944622e178079d574535bca = $(`<div id="html_f7c509eef944622e178079d574535bca" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Puerto del Este<br>             <b>Índice de Viabilidad:</b> 5.08<br>             <b>Ingreso Promedio:</b> $76650.87<br>             <b>Densidad de Población:</b> 2000<br>             <b>Costo de Alquiler:</b> $1131.11             </div>`)[0];
+                popup_91a59a247d6b50740c84ea40f8b8c170.setContent(html_f7c509eef944622e178079d574535bca);
+            
+        
+
+        marker_400266c3e58789214715b00b23754857.bindPopup(popup_91a59a247d6b50740c84ea40f8b8c170)
+        ;
+
+        
+    
+    
+                marker_400266c3e58789214715b00b23754857.setIcon(icon_a8a0ab3786f246df0175327e34a92ebc);
+            
+    
+            var marker_932d6053470f4516dfc71280fbef8726 = L.marker(
+                [-2.7339679589949704, -82.11195679202648],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_540258ded35af82477f30dc64fd48699 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d68f83291f1c415e618423c6d2321a1d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e247365d53f9e612e8f0786dabddc184 = $(`<div id="html_e247365d53f9e612e8f0786dabddc184" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Sol Naciente<br>             <b>Índice de Viabilidad:</b> 5.07<br>             <b>Ingreso Promedio:</b> $59415.00<br>             <b>Densidad de Población:</b> 2522<br>             <b>Costo de Alquiler:</b> $1288.15             </div>`)[0];
+                popup_d68f83291f1c415e618423c6d2321a1d.setContent(html_e247365d53f9e612e8f0786dabddc184);
+            
+        
+
+        marker_932d6053470f4516dfc71280fbef8726.bindPopup(popup_d68f83291f1c415e618423c6d2321a1d)
+        ;
+
+        
+    
+    
+                marker_932d6053470f4516dfc71280fbef8726.setIcon(icon_540258ded35af82477f30dc64fd48699);
+            
+    
+            var marker_7ab591214e3128e617fd41c1a400133f = L.marker(
+                [-19.129623148826585, -85.79444284518955],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_6191d0350ff890e59fcd31d50f4a4182 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2813cefe0104bd761a4309d658c4e3f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8c2ee25f557c077392e12ad702e8dae4 = $(`<div id="html_8c2ee25f557c077392e12ad702e8dae4" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Valle del Sol<br>             <b>Índice de Viabilidad:</b> 5.07<br>             <b>Ingreso Promedio:</b> $55165.27<br>             <b>Densidad de Población:</b> 1823<br>             <b>Costo de Alquiler:</b> $1369.86             </div>`)[0];
+                popup_2813cefe0104bd761a4309d658c4e3f1.setContent(html_8c2ee25f557c077392e12ad702e8dae4);
+            
+        
+
+        marker_7ab591214e3128e617fd41c1a400133f.bindPopup(popup_2813cefe0104bd761a4309d658c4e3f1)
+        ;
+
+        
+    
+    
+                marker_7ab591214e3128e617fd41c1a400133f.setIcon(icon_6191d0350ff890e59fcd31d50f4a4182);
+            
+    
+            var marker_147af38a2b5b44c5a3c7039888cfa3d9 = L.marker(
+                [-20.741796314929847, -70.08241519135932],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_85596c6b4a1873f651ac05a97b8c198c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fa5506ee4d5440f4e57653dbed2e198 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_edde23533486a4643ed6e789896da96a = $(`<div id="html_edde23533486a4643ed6e789896da96a" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Camino Real<br>             <b>Índice de Viabilidad:</b> 5.05<br>             <b>Ingreso Promedio:</b> $36434.73<br>             <b>Densidad de Población:</b> 2897<br>             <b>Costo de Alquiler:</b> $985.15             </div>`)[0];
+                popup_9fa5506ee4d5440f4e57653dbed2e198.setContent(html_edde23533486a4643ed6e789896da96a);
+            
+        
+
+        marker_147af38a2b5b44c5a3c7039888cfa3d9.bindPopup(popup_9fa5506ee4d5440f4e57653dbed2e198)
+        ;
+
+        
+    
+    
+                marker_147af38a2b5b44c5a3c7039888cfa3d9.setIcon(icon_85596c6b4a1873f651ac05a97b8c198c);
+            
+    
+            var marker_e192fdcfd696d58c8c5079d0aaac584d = L.marker(
+                [-8.523588001338076, -78.47507704587406],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_2f4d4cd43b4617f9112df396f637f42a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57dc1924d5c443354df57a4a37bb36c7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2047d5492139e8fb42027dbc90e86c54 = $(`<div id="html_2047d5492139e8fb42027dbc90e86c54" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Sol del Sur<br>             <b>Índice de Viabilidad:</b> 5.05<br>             <b>Ingreso Promedio:</b> $50520.30<br>             <b>Densidad de Población:</b> 2952<br>             <b>Costo de Alquiler:</b> $1464.80             </div>`)[0];
+                popup_57dc1924d5c443354df57a4a37bb36c7.setContent(html_2047d5492139e8fb42027dbc90e86c54);
+            
+        
+
+        marker_e192fdcfd696d58c8c5079d0aaac584d.bindPopup(popup_57dc1924d5c443354df57a4a37bb36c7)
+        ;
+
+        
+    
+    
+                marker_e192fdcfd696d58c8c5079d0aaac584d.setIcon(icon_2f4d4cd43b4617f9112df396f637f42a);
+            
+    
+            var marker_12208428abcd540adb63db711cc59f58 = L.marker(
+                [-17.023218251794294, -86.16007736670869],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_44cf099e76fb09dccde3ca0d1c971d42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0903be437c50a4ee9b8c4ac47ebd06fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b1b28b2f8ce06139570bca1f661ffbbe = $(`<div id="html_b1b28b2f8ce06139570bca1f661ffbbe" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Villa Luz<br>             <b>Índice de Viabilidad:</b> 5.05<br>             <b>Ingreso Promedio:</b> $52871.45<br>             <b>Densidad de Población:</b> 2641<br>             <b>Costo de Alquiler:</b> $1022.10             </div>`)[0];
+                popup_0903be437c50a4ee9b8c4ac47ebd06fb.setContent(html_b1b28b2f8ce06139570bca1f661ffbbe);
+            
+        
+
+        marker_12208428abcd540adb63db711cc59f58.bindPopup(popup_0903be437c50a4ee9b8c4ac47ebd06fb)
+        ;
+
+        
+    
+    
+                marker_12208428abcd540adb63db711cc59f58.setIcon(icon_44cf099e76fb09dccde3ca0d1c971d42);
+            
+    
+            var marker_dfa26912e008b3fbe04d87217297af35 = L.marker(
+                [-3.8214539326768175, -83.29004091833346],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f259f36f894f6197c62e26928fe96d8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53dd06e6582ead255f2c116e87cc79d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d32afcb2e81487cca416bc618e72762b = $(`<div id="html_d32afcb2e81487cca416bc618e72762b" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Bosque Escondido<br>             <b>Índice de Viabilidad:</b> 5.05<br>             <b>Ingreso Promedio:</b> $51915.07<br>             <b>Densidad de Población:</b> 2368<br>             <b>Costo de Alquiler:</b> $1397.87             </div>`)[0];
+                popup_53dd06e6582ead255f2c116e87cc79d6.setContent(html_d32afcb2e81487cca416bc618e72762b);
+            
+        
+
+        marker_dfa26912e008b3fbe04d87217297af35.bindPopup(popup_53dd06e6582ead255f2c116e87cc79d6)
+        ;
+
+        
+    
+    
+                marker_dfa26912e008b3fbe04d87217297af35.setIcon(icon_f259f36f894f6197c62e26928fe96d8b);
+            
+    
+            var marker_106505890b76406c0ce375ba1e82262a = L.marker(
+                [-14.72681524169992, -89.83303003661027],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_7310f51e34dba34c0a14a0759f9ceffc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf9b99b6b667f743ec5a1a1c1f805bcb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4a8b53930393ec37d64c94132f412359 = $(`<div id="html_4a8b53930393ec37d64c94132f412359" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Valle Tranquilo<br>             <b>Índice de Viabilidad:</b> 5.04<br>             <b>Ingreso Promedio:</b> $53988.14<br>             <b>Densidad de Población:</b> 2985<br>             <b>Costo de Alquiler:</b> $1262.87             </div>`)[0];
+                popup_bf9b99b6b667f743ec5a1a1c1f805bcb.setContent(html_4a8b53930393ec37d64c94132f412359);
+            
+        
+
+        marker_106505890b76406c0ce375ba1e82262a.bindPopup(popup_bf9b99b6b667f743ec5a1a1c1f805bcb)
+        ;
+
+        
+    
+    
+                marker_106505890b76406c0ce375ba1e82262a.setIcon(icon_7310f51e34dba34c0a14a0759f9ceffc);
+            
+    
+            var marker_9d5a177267163c8b92f33acc7abfdb1c = L.marker(
+                [-0.7966282208751458, -76.70913017618396],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a96c274775a0b02573e27a74839f5de7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_449708de8c175b0a2f56650ab3f3855f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_90a218b17a17cf0ff507d4b22c4525c8 = $(`<div id="html_90a218b17a17cf0ff507d4b22c4525c8" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Puertovista<br>             <b>Índice de Viabilidad:</b> 5.03<br>             <b>Ingreso Promedio:</b> $60866.02<br>             <b>Densidad de Población:</b> 2064<br>             <b>Costo de Alquiler:</b> $2038.63             </div>`)[0];
+                popup_449708de8c175b0a2f56650ab3f3855f.setContent(html_90a218b17a17cf0ff507d4b22c4525c8);
+            
+        
+
+        marker_9d5a177267163c8b92f33acc7abfdb1c.bindPopup(popup_449708de8c175b0a2f56650ab3f3855f)
+        ;
+
+        
+    
+    
+                marker_9d5a177267163c8b92f33acc7abfdb1c.setIcon(icon_a96c274775a0b02573e27a74839f5de7);
+            
+    
+            var marker_8a951264b0de6635c6b738b882e82fb3 = L.marker(
+                [-0.7221828690577965, -87.90440083962747],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_7cc9b37a2556163869cd70d4a9362c54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f09832ef36f2c9c8a75222f9c4f0541 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c1af4a99d0e4cbb2ce09b66ae8d064f1 = $(`<div id="html_c1af4a99d0e4cbb2ce09b66ae8d064f1" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Villa Hermosa<br>             <b>Índice de Viabilidad:</b> 5.03<br>             <b>Ingreso Promedio:</b> $43023.33<br>             <b>Densidad de Población:</b> 3480<br>             <b>Costo de Alquiler:</b> $1208.87             </div>`)[0];
+                popup_0f09832ef36f2c9c8a75222f9c4f0541.setContent(html_c1af4a99d0e4cbb2ce09b66ae8d064f1);
+            
+        
+
+        marker_8a951264b0de6635c6b738b882e82fb3.bindPopup(popup_0f09832ef36f2c9c8a75222f9c4f0541)
+        ;
+
+        
+    
+    
+                marker_8a951264b0de6635c6b738b882e82fb3.setIcon(icon_7cc9b37a2556163869cd70d4a9362c54);
+            
+    
+            var marker_893a54c6ff23d00ab9da837ad9f082e4 = L.marker(
+                [-11.024738425427948, -72.7203085644961],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_b64d2785686679592ac0239321ea782c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b0f297f627074ec67243fdcc4dbdd41d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73bee4758c8d0da42a830b16bf020219 = $(`<div id="html_73bee4758c8d0da42a830b16bf020219" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Viento Veloz<br>             <b>Índice de Viabilidad:</b> 5.02<br>             <b>Ingreso Promedio:</b> $38331.70<br>             <b>Densidad de Población:</b> 2729<br>             <b>Costo de Alquiler:</b> $1015.22             </div>`)[0];
+                popup_b0f297f627074ec67243fdcc4dbdd41d.setContent(html_73bee4758c8d0da42a830b16bf020219);
+            
+        
+
+        marker_893a54c6ff23d00ab9da837ad9f082e4.bindPopup(popup_b0f297f627074ec67243fdcc4dbdd41d)
+        ;
+
+        
+    
+    
+                marker_893a54c6ff23d00ab9da837ad9f082e4.setIcon(icon_b64d2785686679592ac0239321ea782c);
+            
+    
+            var marker_675e057815b29ad39db130a0945077e6 = L.marker(
+                [-16.068547292976717, -78.95283840870248],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_6394e9c97f98dd18ea192c18dcf40ac7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e27fb3ab69040255021de69de0682e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b69a8f3441f6b486ddc2ab364932a3b1 = $(`<div id="html_b69a8f3441f6b486ddc2ab364932a3b1" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Floraville<br>             <b>Índice de Viabilidad:</b> 5.01<br>             <b>Ingreso Promedio:</b> $47390.08<br>             <b>Densidad de Población:</b> 2070<br>             <b>Costo de Alquiler:</b> $966.12             </div>`)[0];
+                popup_9e27fb3ab69040255021de69de0682e4.setContent(html_b69a8f3441f6b486ddc2ab364932a3b1);
+            
+        
+
+        marker_675e057815b29ad39db130a0945077e6.bindPopup(popup_9e27fb3ab69040255021de69de0682e4)
+        ;
+
+        
+    
+    
+                marker_675e057815b29ad39db130a0945077e6.setIcon(icon_6394e9c97f98dd18ea192c18dcf40ac7);
+            
+    
+            var marker_d05896392d8d65cc80ca0ffac55b4683 = L.marker(
+                [-29.562827123769303, -82.50728462678246],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_1555b79834fcd060c26fd71fe2d9898e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4139a482b7cbcfdffe74907b0a48e80 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e48253e04abeb8949e4161f12577949a = $(`<div id="html_e48253e04abeb8949e4161f12577949a" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Ciudad Futuro<br>             <b>Índice de Viabilidad:</b> 5.00<br>             <b>Ingreso Promedio:</b> $37955.12<br>             <b>Densidad de Población:</b> 2992<br>             <b>Costo de Alquiler:</b> $1337.61             </div>`)[0];
+                popup_c4139a482b7cbcfdffe74907b0a48e80.setContent(html_e48253e04abeb8949e4161f12577949a);
+            
+        
+
+        marker_d05896392d8d65cc80ca0ffac55b4683.bindPopup(popup_c4139a482b7cbcfdffe74907b0a48e80)
+        ;
+
+        
+    
+    
+                marker_d05896392d8d65cc80ca0ffac55b4683.setIcon(icon_1555b79834fcd060c26fd71fe2d9898e);
+            
+    
+            var marker_82ea55e32203f29ab4c31e795144fa88 = L.marker(
+                [-27.46979330105333, -76.1111985505026],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_20750388a4fbb8612b64f15988dd7af6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0bdcd3b4b16fb4045661d555102c808c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87cd0b9f9a38c87673c206c955b3c7ca = $(`<div id="html_87cd0b9f9a38c87673c206c955b3c7ca" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Cruce del Norte<br>             <b>Índice de Viabilidad:</b> 5.00<br>             <b>Ingreso Promedio:</b> $62666.09<br>             <b>Densidad de Población:</b> 2295<br>             <b>Costo de Alquiler:</b> $1605.33             </div>`)[0];
+                popup_0bdcd3b4b16fb4045661d555102c808c.setContent(html_87cd0b9f9a38c87673c206c955b3c7ca);
+            
+        
+
+        marker_82ea55e32203f29ab4c31e795144fa88.bindPopup(popup_0bdcd3b4b16fb4045661d555102c808c)
+        ;
+
+        
+    
+    
+                marker_82ea55e32203f29ab4c31e795144fa88.setIcon(icon_20750388a4fbb8612b64f15988dd7af6);
+            
+    
+            var marker_a3964b7173521420672c5fdae93d0d93 = L.marker(
+                [-4.200012012835177, -82.05260609626285],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_1507614c01db81119da9dac795516ea8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8f74b372c3d120ecfbd8a855f866e48 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_11ff74d57203d050fb2156b6e4db1285 = $(`<div id="html_11ff74d57203d050fb2156b6e4db1285" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Costa Rica<br>             <b>Índice de Viabilidad:</b> 5.00<br>             <b>Ingreso Promedio:</b> $31366.36<br>             <b>Densidad de Población:</b> 2221<br>             <b>Costo de Alquiler:</b> $1465.15             </div>`)[0];
+                popup_a8f74b372c3d120ecfbd8a855f866e48.setContent(html_11ff74d57203d050fb2156b6e4db1285);
+            
+        
+
+        marker_a3964b7173521420672c5fdae93d0d93.bindPopup(popup_a8f74b372c3d120ecfbd8a855f866e48)
+        ;
+
+        
+    
+    
+                marker_a3964b7173521420672c5fdae93d0d93.setIcon(icon_1507614c01db81119da9dac795516ea8);
+            
+    
+            var marker_9af01d24cc8c1e07bb48a9a976dcbf65 = L.marker(
+                [-21.294186293199743, -76.45797179756269],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_f1f4c0d03296cd625bcf7d0d3eff0837 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e38c60d94ed57808a1754cf4e2779f4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a6224c21d99e611df8134ea7d15c6b9b = $(`<div id="html_a6224c21d99e611df8134ea7d15c6b9b" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Río Verde<br>             <b>Índice de Viabilidad:</b> 4.99<br>             <b>Ingreso Promedio:</b> $36620.20<br>             <b>Densidad de Población:</b> 3378<br>             <b>Costo de Alquiler:</b> $1879.59             </div>`)[0];
+                popup_2e38c60d94ed57808a1754cf4e2779f4.setContent(html_a6224c21d99e611df8134ea7d15c6b9b);
+            
+        
+
+        marker_9af01d24cc8c1e07bb48a9a976dcbf65.bindPopup(popup_2e38c60d94ed57808a1754cf4e2779f4)
+        ;
+
+        
+    
+    
+                marker_9af01d24cc8c1e07bb48a9a976dcbf65.setIcon(icon_f1f4c0d03296cd625bcf7d0d3eff0837);
+            
+    
+            var marker_94345e76720f26de7b0979230b693216 = L.marker(
+                [-9.668766945431535, -70.46194171460965],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_34d4f0d1cbf64aa446001fc72f6772b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb7c316548b9b863b849b4bdf675767f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c3545dc093a644dfe9db29e7fe1de7c9 = $(`<div id="html_c3545dc093a644dfe9db29e7fe1de7c9" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Faro Brillante<br>             <b>Índice de Viabilidad:</b> 4.98<br>             <b>Ingreso Promedio:</b> $38117.71<br>             <b>Densidad de Población:</b> 2110<br>             <b>Costo de Alquiler:</b> $585.40             </div>`)[0];
+                popup_bb7c316548b9b863b849b4bdf675767f.setContent(html_c3545dc093a644dfe9db29e7fe1de7c9);
+            
+        
+
+        marker_94345e76720f26de7b0979230b693216.bindPopup(popup_bb7c316548b9b863b849b4bdf675767f)
+        ;
+
+        
+    
+    
+                marker_94345e76720f26de7b0979230b693216.setIcon(icon_34d4f0d1cbf64aa446001fc72f6772b5);
+            
+    
+            var marker_7c6db43f214c7483ef7cb57b2edd2079 = L.marker(
+                [-26.205946060076737, -79.66989904774886],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_1f24f734812a9d985f4014f432a348e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e38268404fbaf86a45fbe0a3a09aaf9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2516f20511dfb4b6953b532633e587d7 = $(`<div id="html_2516f20511dfb4b6953b532633e587d7" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Canyon Grande<br>             <b>Índice de Viabilidad:</b> 4.98<br>             <b>Ingreso Promedio:</b> $34299.66<br>             <b>Densidad de Población:</b> 4117<br>             <b>Costo de Alquiler:</b> $1243.88             </div>`)[0];
+                popup_5e38268404fbaf86a45fbe0a3a09aaf9.setContent(html_2516f20511dfb4b6953b532633e587d7);
+            
+        
+
+        marker_7c6db43f214c7483ef7cb57b2edd2079.bindPopup(popup_5e38268404fbaf86a45fbe0a3a09aaf9)
+        ;
+
+        
+    
+    
+                marker_7c6db43f214c7483ef7cb57b2edd2079.setIcon(icon_1f24f734812a9d985f4014f432a348e8);
+            
+    
+            var marker_8043d07d7402032647cfca11f79406dc = L.marker(
+                [-17.37436252840095, -77.30408879708976],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a6b0a38e06e8b2339665658458f946ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f51eef850a08f7a80fecd88fafc8e8c9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_82da09141c6790f1f2a05faca5a1f4d5 = $(`<div id="html_82da09141c6790f1f2a05faca5a1f4d5" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Villa del Lago<br>             <b>Índice de Viabilidad:</b> 4.98<br>             <b>Ingreso Promedio:</b> $37508.25<br>             <b>Densidad de Población:</b> 2910<br>             <b>Costo de Alquiler:</b> $790.21             </div>`)[0];
+                popup_f51eef850a08f7a80fecd88fafc8e8c9.setContent(html_82da09141c6790f1f2a05faca5a1f4d5);
+            
+        
+
+        marker_8043d07d7402032647cfca11f79406dc.bindPopup(popup_f51eef850a08f7a80fecd88fafc8e8c9)
+        ;
+
+        
+    
+    
+                marker_8043d07d7402032647cfca11f79406dc.setIcon(icon_a6b0a38e06e8b2339665658458f946ee);
+            
+    
+            var marker_0a7f7fbfe3906b2cadf67f64a7cded52 = L.marker(
+                [-15.005355366640597, -85.1496298604914],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_dc13a2743912e823330888d063c0afa6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_361789af8abddde4826c212ef1816150 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65b24cc9d4fff7608e1c2d8cd5c5640f = $(`<div id="html_65b24cc9d4fff7608e1c2d8cd5c5640f" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> La Paz<br>             <b>Índice de Viabilidad:</b> 4.95<br>             <b>Ingreso Promedio:</b> $42101.16<br>             <b>Densidad de Población:</b> 2497<br>             <b>Costo de Alquiler:</b> $1637.51             </div>`)[0];
+                popup_361789af8abddde4826c212ef1816150.setContent(html_65b24cc9d4fff7608e1c2d8cd5c5640f);
+            
+        
+
+        marker_0a7f7fbfe3906b2cadf67f64a7cded52.bindPopup(popup_361789af8abddde4826c212ef1816150)
+        ;
+
+        
+    
+    
+                marker_0a7f7fbfe3906b2cadf67f64a7cded52.setIcon(icon_dc13a2743912e823330888d063c0afa6);
+            
+    
+            var marker_5eccadd618100b0fe268e41c738afb66 = L.marker(
+                [-0.2422144723859389, -83.20937341870388],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_ca7aff28d649475dec9073e65c5e1fa3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0311772ff3c5e4f7ea4cf360451c18aa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d92efe3717359ad68b7742ea6479404 = $(`<div id="html_1d92efe3717359ad68b7742ea6479404" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Playa Serena<br>             <b>Índice de Viabilidad:</b> 4.91<br>             <b>Ingreso Promedio:</b> $24666.97<br>             <b>Densidad de Población:</b> 3019<br>             <b>Costo de Alquiler:</b> $500.00             </div>`)[0];
+                popup_0311772ff3c5e4f7ea4cf360451c18aa.setContent(html_1d92efe3717359ad68b7742ea6479404);
+            
+        
+
+        marker_5eccadd618100b0fe268e41c738afb66.bindPopup(popup_0311772ff3c5e4f7ea4cf360451c18aa)
+        ;
+
+        
+    
+    
+                marker_5eccadd618100b0fe268e41c738afb66.setIcon(icon_ca7aff28d649475dec9073e65c5e1fa3);
+            
+    
+            var marker_f3e111d2055fee6b150a363bf9653c6d = L.marker(
+                [-29.36025128067256, -80.54804265752114],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_a2a46209a923ef58e6e9b4ad8d20d3e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3fb4f3fcec58cef78c857eff8556e5c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1313af897ca424ccd8a683edd154e43 = $(`<div id="html_a1313af897ca424ccd8a683edd154e43" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Rincón Mágico<br>             <b>Índice de Viabilidad:</b> 4.89<br>             <b>Ingreso Promedio:</b> $47513.67<br>             <b>Densidad de Población:</b> 2441<br>             <b>Costo de Alquiler:</b> $1538.60             </div>`)[0];
+                popup_c3fb4f3fcec58cef78c857eff8556e5c.setContent(html_a1313af897ca424ccd8a683edd154e43);
+            
+        
+
+        marker_f3e111d2055fee6b150a363bf9653c6d.bindPopup(popup_c3fb4f3fcec58cef78c857eff8556e5c)
+        ;
+
+        
+    
+    
+                marker_f3e111d2055fee6b150a363bf9653c6d.setIcon(icon_a2a46209a923ef58e6e9b4ad8d20d3e8);
+            
+    
+            var marker_c296c01e6ff4258e4c8ad9994e1aa871 = L.marker(
+                [-13.53651799480398, -73.87637434873213],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_408d697249c85a8c7178caf8261c1e4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_155294ba3cde437330e297622f5f7ce5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a7672a9ac06ffbbe88e38c729c97092e = $(`<div id="html_a7672a9ac06ffbbe88e38c729c97092e" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Montaña Fuerte<br>             <b>Índice de Viabilidad:</b> 4.88<br>             <b>Ingreso Promedio:</b> $39250.75<br>             <b>Densidad de Población:</b> 1721<br>             <b>Costo de Alquiler:</b> $1403.39             </div>`)[0];
+                popup_155294ba3cde437330e297622f5f7ce5.setContent(html_a7672a9ac06ffbbe88e38c729c97092e);
+            
+        
+
+        marker_c296c01e6ff4258e4c8ad9994e1aa871.bindPopup(popup_155294ba3cde437330e297622f5f7ce5)
+        ;
+
+        
+    
+    
+                marker_c296c01e6ff4258e4c8ad9994e1aa871.setIcon(icon_408d697249c85a8c7178caf8261c1e4a);
+            
+    
+            var marker_f95eeb82835b56da8d2c22d1bdab7786 = L.marker(
+                [-11.185352946571452, -87.083225752458],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_b76904efdcdccc3eb2d54bcb702e972f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e19c922fcb67f1557cdd97b7bd789318 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f183faec0232c035e66378f287a0d7b3 = $(`<div id="html_f183faec0232c035e66378f287a0d7b3" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Lago Azul<br>             <b>Índice de Viabilidad:</b> 4.77<br>             <b>Ingreso Promedio:</b> $45721.09<br>             <b>Densidad de Población:</b> 2040<br>             <b>Costo de Alquiler:</b> $2380.59             </div>`)[0];
+                popup_e19c922fcb67f1557cdd97b7bd789318.setContent(html_f183faec0232c035e66378f287a0d7b3);
+            
+        
+
+        marker_f95eeb82835b56da8d2c22d1bdab7786.bindPopup(popup_e19c922fcb67f1557cdd97b7bd789318)
+        ;
+
+        
+    
+    
+                marker_f95eeb82835b56da8d2c22d1bdab7786.setIcon(icon_b76904efdcdccc3eb2d54bcb702e972f);
+            
+    
+            var marker_358e3cd38cef637558ac14f6551839ff = L.marker(
+                [-1.8993698951678293, -86.10345895109717],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_5b2c8d60cc9b6149c95ce4658675979d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_620f7b74165d56c338f2edb2692ab9cf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f36842a029c3caacd5f8eeb0c3f1bb17 = $(`<div id="html_f36842a029c3caacd5f8eeb0c3f1bb17" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Pueblo Esperanza<br>             <b>Índice de Viabilidad:</b> 4.76<br>             <b>Ingreso Promedio:</b> $34272.52<br>             <b>Densidad de Población:</b> 2365<br>             <b>Costo de Alquiler:</b> $1495.83             </div>`)[0];
+                popup_620f7b74165d56c338f2edb2692ab9cf.setContent(html_f36842a029c3caacd5f8eeb0c3f1bb17);
+            
+        
+
+        marker_358e3cd38cef637558ac14f6551839ff.bindPopup(popup_620f7b74165d56c338f2edb2692ab9cf)
+        ;
+
+        
+    
+    
+                marker_358e3cd38cef637558ac14f6551839ff.setIcon(icon_5b2c8d60cc9b6149c95ce4658675979d);
+            
+    
+            var marker_91389df52034a62e0f5cace2351ea352 = L.marker(
+                [-1.4210763954766286, -79.98779277646146],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_5ee3b8a07896368702812a3822982262 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e884453879b35e3d43a6c636496f1cd2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_79bfe5d493974ac772e85e4fb0be83dc = $(`<div id="html_79bfe5d493974ac772e85e4fb0be83dc" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Tech City<br>             <b>Índice de Viabilidad:</b> 4.71<br>             <b>Ingreso Promedio:</b> $62618.58<br>             <b>Densidad de Población:</b> 500<br>             <b>Costo de Alquiler:</b> $845.26             </div>`)[0];
+                popup_e884453879b35e3d43a6c636496f1cd2.setContent(html_79bfe5d493974ac772e85e4fb0be83dc);
+            
+        
+
+        marker_91389df52034a62e0f5cace2351ea352.bindPopup(popup_e884453879b35e3d43a6c636496f1cd2)
+        ;
+
+        
+    
+    
+                marker_91389df52034a62e0f5cace2351ea352.setIcon(icon_5ee3b8a07896368702812a3822982262);
+            
+    
+            var marker_77163973836cc6608e97eeb40ffa04ce = L.marker(
+                [-15.207123028912434, -71.90673462785404],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_e21f4c62ed337d475edc0ecdf9fdfc5f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b96e0feaeadb95ef5c794764bf8176cf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5a09c0624db302badf39b28db2cbd9ac = $(`<div id="html_5a09c0624db302badf39b28db2cbd9ac" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Sol Dorado<br>             <b>Índice de Viabilidad:</b> 4.68<br>             <b>Ingreso Promedio:</b> $31654.43<br>             <b>Densidad de Población:</b> 2256<br>             <b>Costo de Alquiler:</b> $2209.82             </div>`)[0];
+                popup_b96e0feaeadb95ef5c794764bf8176cf.setContent(html_5a09c0624db302badf39b28db2cbd9ac);
+            
+        
+
+        marker_77163973836cc6608e97eeb40ffa04ce.bindPopup(popup_b96e0feaeadb95ef5c794764bf8176cf)
+        ;
+
+        
+    
+    
+                marker_77163973836cc6608e97eeb40ffa04ce.setIcon(icon_e21f4c62ed337d475edc0ecdf9fdfc5f);
+            
+    
+            var marker_7330cfebed3b4d0d741d26c2ef5ee030 = L.marker(
+                [-21.419298789506, -87.42672539669994],
+                {
+}
+            ).addTo(map_5dbb7121790b03f7a8639ca846c26016);
+        
+    
+            var icon_28ecc75e1694b79f35e747abe9fabaea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd9fdf729eee34037b3813a473f2f15a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cebd203ac8df5a477563458e959be91b = $(`<div id="html_cebd203ac8df5a477563458e959be91b" style="width: 100.0%; height: 100.0%;">             <b>Ciudad:</b> Ciudad Eterna<br>             <b>Índice de Viabilidad:</b> 4.52<br>             <b>Ingreso Promedio:</b> $39993.36<br>             <b>Densidad de Población:</b> 663<br>             <b>Costo de Alquiler:</b> $1581.10             </div>`)[0];
+                popup_fd9fdf729eee34037b3813a473f2f15a.setContent(html_cebd203ac8df5a477563458e959be91b);
+            
+        
+
+        marker_7330cfebed3b4d0d741d26c2ef5ee030.bindPopup(popup_fd9fdf729eee34037b3813a473f2f15a)
+        ;
+
+        
+    
+    
+                marker_7330cfebed3b4d0d741d26c2ef5ee030.setIcon(icon_28ecc75e1694b79f35e747abe9fabaea);
+            
+</script>
+</html>
